@@ -6,6 +6,22 @@ Turn TradingView, TrendSpider, Discord and Telegram alerts into broker orders: a
 
 This repository collects working examples for one job: getting an alert you already produce to place an order in a brokerage account, without writing a broker integration yourself. Everything here is checked against the [Nyria docs](https://docs.nyria.io), which stay the source of truth for field names and behavior. Examples that are run through Nyria's alert tester live in [Nyria-LLC/trading-alert-examples](https://github.com/Nyria-LLC/trading-alert-examples).
 
+## Quickstart
+
+1. Create a free Nyria account, a strategy and a bot on Nyria Paper. Open the strategy's Integration tab and copy the webhook URL.
+2. Send an alert:
+
+```sh
+export NYRIA_WEBHOOK_URL="https://trades.nyria.io/webhooks/<your-strategy-token>"
+curl -X POST "$NYRIA_WEBHOOK_URL" -H "Content-Type: application/json" -d '{"ticker": "SPY", "action": "buy"}'
+```
+
+3. Open the bot's Logs tab to see the order Nyria placed on paper. A `200` means Nyria read the alert, not that the broker filled it.
+
+From TradingView, paste the message in [default-strategy-message.json](examples/tradingview/default-strategy-message.json) into the alert's Message box and the strategy's webhook URL into Webhook URL. Check any alert first in the [Nyria alert tester](https://nyria.io/tools/alert-tester).
+
+Building with Claude Code or Cursor? [Nyria-LLC/ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) has the rules and prompts, and [Nyria-LLC/nyria-mcp](https://github.com/Nyria-LLC/nyria-mcp) connects an MCP client to a strategy.
+
 ## Questions answered
 
 - [What is trading alert automation?](#what-is-trading-alert-automation)
