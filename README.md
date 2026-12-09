@@ -32,6 +32,7 @@ Building with Claude Code or Cursor? [Nyria-LLC/ai-trading-bot-starter](https://
 - [Can alerts trade options and multi-leg spreads?](#can-alerts-trade-options)
 - [Can alerts trade crypto?](#can-alerts-trade-crypto)
 - [Should I test on paper first?](#paper-first)
+- [What happens when an order is rejected or partly filled?](#what-happens-when-an-order-is-rejected-or-partly-filled)
 - [What can alert automation not do?](#limits)
 - [Short answers to common questions](FAQ.md)
 
@@ -468,6 +469,12 @@ Crypto spot trades at Alpaca and on Nyria Paper. Charles Schwab and Tradier do n
 Run every new alert through a paper bot before any live account sees it. Nyria Paper is a free simulated broker with no card and no time limit. Let the alerts fire for a few sessions and compare each order on the bot's log with the alert that caused it. Look for doubled alerts, missed alerts and readings that differ from what you meant. Move to a live bot only when they match, and start with a small budget per entry.
 
 A paper fill shows that your alert was read and routed. It does not predict how a live fill would have gone.
+
+## What happens when an order is rejected or partly filled?
+
+- A broker can refuse an order. Nyria marks it rejected, shows the broker's reason in the bot's Logs tab and does not resend a rejected entry.
+- On an option spread, some legs can fill while others do not. Nyria tracks the legs that filled and exits them on the next exit alert. Check the broker's positions page for which legs filled, and close what you do not want to hold there.
+- Nyria Paper fills in full and does not simulate broker rejections or partial fills, so those only appear on a live account. Start live bots with a small budget per entry.
 
 ## Limits
 
