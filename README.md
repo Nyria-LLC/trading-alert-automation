@@ -508,6 +508,20 @@ A paper fill shows that your alert was read and routed. It does not predict how 
 - [Paper trading](https://docs.nyria.io/paper-trading)
 - [Alert tester](https://nyria.io/tools/alert-tester) and [TradingView alert message builder](https://nyria.io/tools/tradingview-alert-builder)
 
+## Guides
+
+More alert sources, at Charles Schwab:
+
+- [TrendSpider alerts to Charles Schwab](https://nyria.io/automate/trendspider-to-schwab)
+- [Discord alerts to Charles Schwab](https://nyria.io/automate/discord-to-schwab)
+- [Telegram alerts to Charles Schwab](https://nyria.io/automate/telegram-to-schwab)
+- [Webhook alerts to Charles Schwab](https://nyria.io/automate/webhook-to-schwab)
+
+Weighing Nyria against another alert-to-order tool:
+
+- [Nyria vs TradersPost](https://nyria.io/compare/traderspost)
+- [Nyria vs SignalStack](https://nyria.io/compare/signalstack)
+
 ## Built for Nyria
 
 The examples in this repository target [Nyria](https://nyria.io), a service that reads alerts from these sources and places the orders in your broker account. The message shapes follow its docs, so they will not match other tools unchanged. The examples are MIT licensed, and issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
