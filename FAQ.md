@@ -40,4 +40,4 @@ Yes. `POST` a JSON body such as `{"ticker": "AAPL", "action": "OPEN", "direction
 
 ## Can I automate Discord or Telegram trade calls?
 
-Yes, from a server or chat you run. Nyria reads one Discord channel or one Telegram group or channel, works out the ticker, side and action from the message, and each bot places the order in its own account. Messages are read as written, so `BTO SPY 12/18 780C` and `Close SPY long` both work. More: [Discord alerts to broker orders](https://nyria.io/guides/discord-alerts-to-broker) and [Telegram alerts to broker orders](https://nyria.io/guides/telegram-alerts-to-broker).
+Yes, from a server or chat you run. Nyria reads one Discord channel or one Telegram group or channel, works out the ticker, side and action from the message, and each bot places the order in its own account. Messages are read as written, so `BTO SPY 3/19 780C` and `Close SPY long` both work. More: [Discord alerts to broker orders](https://nyria.io/guides/discord-alerts-to-broker) and [Telegram alerts to broker orders](https://nyria.io/guides/telegram-alerts-to-broker).

@@ -62,19 +62,19 @@ case "$1" in
   # Option legs, for strategies whose contract selection is "Provided in alert".
   # Each leg takes side (CALL or PUT), strike, expiration (YYYY-MM-DD) and, optionally, action.
   call-leg)
-    post_json '{"ticker": "SPY", "action": "open", "direction": "long", "legs": [{"side": "CALL", "strike": 780, "expiration": "2026-11-20"}]}' ;;
+    post_json '{"ticker": "SPY", "action": "open", "direction": "long", "legs": [{"side": "CALL", "strike": 780, "expiration": "2027-02-19"}]}' ;;
   put-leg)
-    post_json '{"ticker": "SPY", "action": "open", "direction": "long", "legs": [{"side": "PUT", "strike": 740, "expiration": "2026-11-20"}]}' ;;
+    post_json '{"ticker": "SPY", "action": "open", "direction": "long", "legs": [{"side": "PUT", "strike": 740, "expiration": "2027-02-19"}]}' ;;
   close-option-leg)
-    post_json '{"ticker": "SPY", "action": "CLOSE", "direction": "LONG", "legs": [{"side": "CALL", "strike": 780, "expiration": "2026-11-20", "action": "sell_to_close"}]}' ;;
+    post_json '{"ticker": "SPY", "action": "CLOSE", "direction": "LONG", "legs": [{"side": "CALL", "strike": 780, "expiration": "2027-02-19", "action": "sell_to_close"}]}' ;;
 
   # A two-leg vertical credit spread (bear call) with a net limit price. Up to 4 legs, one expiration.
   vertical-spread)
-    post_json '{"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 1.00, "legs": [{"side": "CALL", "strike": 800, "expiration": "2026-11-20", "action": "sell_to_open"}, {"side": "CALL", "strike": 810, "expiration": "2026-11-20", "action": "buy_to_open"}]}' ;;
+    post_json '{"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 1.00, "legs": [{"side": "CALL", "strike": 800, "expiration": "2027-02-19", "action": "sell_to_open"}, {"side": "CALL", "strike": 810, "expiration": "2027-02-19", "action": "buy_to_open"}]}' ;;
 
   # A four-leg iron condor: short 745 put and 800 call, long 740 put and 805 call.
   iron-condor)
-    post_json '{"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 2.00, "legs": [{"side": "PUT", "strike": 745, "expiration": "2026-11-20", "action": "sell_to_open"}, {"side": "PUT", "strike": 740, "expiration": "2026-11-20", "action": "buy_to_open"}, {"side": "CALL", "strike": 800, "expiration": "2026-11-20", "action": "sell_to_open"}, {"side": "CALL", "strike": 805, "expiration": "2026-11-20", "action": "buy_to_open"}]}' ;;
+    post_json '{"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 2.00, "legs": [{"side": "PUT", "strike": 745, "expiration": "2027-02-19", "action": "sell_to_open"}, {"side": "PUT", "strike": 740, "expiration": "2027-02-19", "action": "buy_to_open"}, {"side": "CALL", "strike": 800, "expiration": "2027-02-19", "action": "sell_to_open"}, {"side": "CALL", "strike": 805, "expiration": "2027-02-19", "action": "buy_to_open"}]}' ;;
 
   # What a TradingView strategy alert sends: Nyria reads the position change.
   tradingview-position-change)

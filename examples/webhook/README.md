@@ -95,12 +95,12 @@ A single-leg option, bought and later closed:
 
 ```json
 {"ticker": "SPY", "action": "open", "direction": "long",
- "legs": [{"side": "CALL", "strike": 780, "expiration": "2026-11-20"}]}
+ "legs": [{"side": "CALL", "strike": 780, "expiration": "2027-02-19"}]}
 ```
 
 ```json
 {"ticker": "SPY", "action": "CLOSE", "direction": "LONG",
- "legs": [{"side": "CALL", "strike": 780, "expiration": "2026-11-20", "action": "sell_to_close"}]}
+ "legs": [{"side": "CALL", "strike": 780, "expiration": "2027-02-19", "action": "sell_to_close"}]}
 ```
 
 A bear call spread for a net credit:
@@ -108,8 +108,8 @@ A bear call spread for a net credit:
 ```json
 {"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 1.00,
  "legs": [
-   {"side": "CALL", "strike": 800, "expiration": "2026-11-20", "action": "sell_to_open"},
-   {"side": "CALL", "strike": 810, "expiration": "2026-11-20", "action": "buy_to_open"}
+   {"side": "CALL", "strike": 800, "expiration": "2027-02-19", "action": "sell_to_open"},
+   {"side": "CALL", "strike": 810, "expiration": "2027-02-19", "action": "buy_to_open"}
  ]}
 ```
 
@@ -118,10 +118,10 @@ A four-leg iron condor:
 ```json
 {"ticker": "SPY", "action": "OPEN", "direction": "SHORT", "price": 2.00,
  "legs": [
-   {"side": "PUT",  "strike": 745, "expiration": "2026-11-20", "action": "sell_to_open"},
-   {"side": "PUT",  "strike": 740, "expiration": "2026-11-20", "action": "buy_to_open"},
-   {"side": "CALL", "strike": 800, "expiration": "2026-11-20", "action": "sell_to_open"},
-   {"side": "CALL", "strike": 805, "expiration": "2026-11-20", "action": "buy_to_open"}
+   {"side": "PUT",  "strike": 745, "expiration": "2027-02-19", "action": "sell_to_open"},
+   {"side": "PUT",  "strike": 740, "expiration": "2027-02-19", "action": "buy_to_open"},
+   {"side": "CALL", "strike": 800, "expiration": "2027-02-19", "action": "sell_to_open"},
+   {"side": "CALL", "strike": 805, "expiration": "2027-02-19", "action": "buy_to_open"}
  ]}
 ```
 

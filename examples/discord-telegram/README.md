@@ -16,7 +16,7 @@ Every alert needs a ticker, a direction and an action. Word exits the same way a
 | `Close SPY long` | Close the long SPY position. |
 | `Close short BTC` | Close the short BTC position. |
 | `AAPL 345C buy to open` | Buy to open the AAPL 345 call. |
-| `BTO SPY 12/18 780C` | Buy to open: `12/18` is the expiration, `780C` the 780 call. |
+| `BTO SPY 3/19 780C` | Buy to open: `3/19` is the expiration, `780C` the 780 call. |
 | `SPY 780C/781C bull call spread` | A bull call spread on those strikes. |
 | `longed NVDA at 224.40, stop 221` | Long NVDA entry from a quoted tweet. The price and stop are read as metadata; no stop order is placed. |
 | `thinking about SPY?` | Nothing. Questions and hedged wording place no order. |

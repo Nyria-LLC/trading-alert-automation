@@ -113,7 +113,7 @@ Nyria reads one channel of a server you run, as a bot with the View Channels per
 
 ```text
 SPY long entry
-BTO SPY 12/18 780C
+BTO SPY 3/19 780C
 Close SPY long
 ```
 
@@ -441,11 +441,11 @@ There is no fixed template. A ticker, a direction and an action are enough.
 | Format | Example | Where it is used |
 |---|---|---|
 | Plain text | `long SPY here`, `SPY long entry`, `Close short BTC` | Every source |
-| Plain text, option | `BTO SPY 12/18 780C`, `SPY 780C buy to open` | Discord, Telegram, custom webhook |
+| Plain text, option | `BTO SPY 3/19 780C`, `SPY 780C buy to open` | Discord, Telegram, custom webhook |
 | Minimal JSON | `{"ticker": "SPY", "action": "buy"}` | TradingView, TrendSpider, custom webhook |
 | TradingView default strategy message | `{"action": "{{strategy.order.action}}", "instrument": "{{ticker}}", "marketPosition": "{{strategy.market_position}}", "prevMarketPosition": "{{strategy.prev_market_position}}", "contracts": "{{strategy.order.contracts}}", "price": {{close}}}` | TradingView strategies |
 | Explicit JSON | `{"instrument": "SPY", "action": "OPEN", "direction": "LONG", "order_type": "limit", "price": 771.20}` | Custom webhook, TradingView indicators |
-| JSON with option legs | `{"ticker": "SPY", "action": "OPEN", "direction": "LONG", "legs": [{"side": "CALL", "strike": 780, "expiration": "2026-12-18"}]}` | Strategies set to "Provided in alert" |
+| JSON with option legs | `{"ticker": "SPY", "action": "OPEN", "direction": "LONG", "legs": [{"side": "CALL", "strike": 780, "expiration": "2027-03-19"}]}` | Strategies set to "Provided in alert" |
 
 How `buy` and `sell` are read depends on the strategy. On a long-only strategy, `buy` opens a long and `sell` closes it. On a strategy that trades both sides, `buy` covers an open short and otherwise opens a long, and `sell` closes an open long and otherwise opens a short. To state the side explicitly, send `action` (`OPEN` or `CLOSE`) with `direction` (`LONG` or `SHORT`).
 
@@ -456,7 +456,7 @@ The `ticker`, `instrument` and `symbol` keys all mean the same thing. Field-by-f
 Yes. Options strategies can hold up to 4 legs, all on one expiration, which covers single calls and puts, verticals and iron condors. A spread goes to the broker as one order. Contracts come from one of two places:
 
 - **From my rules**: the alert only says the direction, and the strategy's leg rules pick strikes and expiration (by delta, by a number of strikes from at-the-money, by target price or as an offset from another leg). TradingView options strategies always work this way.
-- **Provided in alert**: the alert carries a `legs` array with one entry per leg, or a Discord or Telegram line such as `BTO SPY 12/18 780C`. See [examples/webhook](examples/webhook).
+- **Provided in alert**: the alert carries a `legs` array with one entry per leg, or a Discord or Telegram line such as `BTO SPY 3/19 780C`. See [examples/webhook](examples/webhook).
 
 Calendars, diagonals and ratio spreads cannot be built, because every leg shares one expiration and one quantity.
 

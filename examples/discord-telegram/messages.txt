@@ -11,8 +11,8 @@ AAPL 345C buy to open
 sold half SPY 780C
 
 # Options with the contract in the message (strategies set to "Provided in alert")
-BTO SPY 12/18 780C
-BTO 1 SPY 12/18 $780 CALL @ 14.50
+BTO SPY 3/19 780C
+BTO 1 SPY 3/19 $780 CALL @ 14.50
 SPY 780C/781C bull call spread
 
 # Quoted tweets (Discord, when the tweet unfurls)

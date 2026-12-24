@@ -21,7 +21,7 @@ import urllib.error
 import urllib.request
 
 PLACEHOLDER = "<your-token>"
-EXPIRATION = "2026-11-20"  # YYYY-MM-DD, a listed expiration
+EXPIRATION = "2027-02-19"  # YYYY-MM-DD, a listed expiration
 
 
 def leg(side, strike, action):
