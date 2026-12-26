@@ -24,7 +24,7 @@ Only inside its own conditional orders. thinkScript builds studies, scans, strat
 
 ## Which brokers can alerts trade at?
 
-Charles Schwab, Tradier, tastytrade, Alpaca and Nyria Paper, the free simulated broker. Interactive Brokers is not among them. Stocks, options up to 4 legs and, at Alpaca and on Nyria Paper, crypto spot. More: [Which brokers TradingView alerts can trade](https://nyria.io/guides/which-brokers-tradingview-alerts-can-trade).
+Charles Schwab, Tradier, tastytrade, Tradovate, Alpaca, Binance, Coinbase, Kraken, OKX, MEXC, Hyperliquid, Kraken Futures, My Funded Perps and Nyria Paper, the free simulated broker. Interactive Brokers is not among them. Stocks and options up to 4 legs, futures at tastytrade and Tradovate, crypto spot and perps. More: [Which brokers TradingView alerts can trade](https://nyria.io/guides/which-brokers-tradingview-alerts-can-trade).
 
 ## How do I automate Alpaca from alerts?
 

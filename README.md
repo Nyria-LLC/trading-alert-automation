@@ -462,7 +462,7 @@ Calendars, diagonals and ratio spreads cannot be built, because every leg shares
 
 ## Can alerts trade crypto?
 
-Crypto spot trades at Alpaca and on Nyria Paper. Charles Schwab and Tradier do not carry it, and tastytrade disabled crypto in its API on 29 June 2026. Send a crypto ticker such as `BTCUSD`, sized from the bot's budget per entry; crypto trades in fractions, so a $100 entry with BTC at $64,000 buys 0.00156 BTC. Crypto perpetual futures are simulated on Nyria Paper only. There are no exchange futures or forex.
+Crypto spot trades at Alpaca, Binance, Coinbase, Kraken, MEXC, OKX and on Nyria Paper. Charles Schwab and Tradier do not carry it, and tastytrade disabled crypto in its API on 29 June 2026. Send a crypto ticker such as `BTCUSD`, sized from the bot's budget per entry; crypto trades in fractions, so a $100 entry with BTC at $64,000 buys 0.00156 BTC. Perps trade at Hyperliquid, Kraken Futures and My Funded Perps. Futures trade at tastytrade and Tradovate. There is no forex.
 
 ## Paper first
 
@@ -478,8 +478,8 @@ A paper fill shows that your alert was read and routed. It does not predict how 
 
 ## Limits
 
-- Brokers: Charles Schwab, Tradier, tastytrade, Alpaca and Nyria Paper.
-- Stocks, crypto spot and options up to 4 legs on one expiration. No futures or forex.
+- Brokers: Charles Schwab, Tradier, tastytrade, Tradovate, Alpaca and Nyria Paper. Crypto spot also at Binance, Coinbase, Kraken, MEXC and OKX. Perps at Hyperliquid, Kraken Futures and My Funded Perps.
+- Stocks, options up to 4 legs on one expiration, futures, crypto spot and perps. No forex.
 - Market and limit orders only. Nyria places no stop or target order at your broker; exits come from your exit alerts.
 - `MODIFY` works on Tradier and Alpaca. Schwab and tastytrade refuse it.
 - No daily-loss cap: a bot keeps taking alerts until you pause it.
