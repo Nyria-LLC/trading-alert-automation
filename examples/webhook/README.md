@@ -40,7 +40,7 @@ Apart from the ticker and the action, every field is optional.
 | `legs` | Option legs, for strategies whose contract selection is **Provided in alert**. Up to 4, all on one expiration. |
 | `metadata.message_id` | Used to spot duplicates instead of a hash of the body. |
 
-An alert cannot set the size of an entry. Size comes from the bot's budget per entry, and a `quantity` or `notional` key on an entry alert is ignored.
+An alert cannot set the size of an entry. Size comes from the bot's budget per entry, and a `quantity` or `notional` key on an entry alert never sets a bot's size.
 
 ### Option legs
 
@@ -65,7 +65,7 @@ curl -X POST https://trades.nyria.io/webhooks/<your-token> \
   -d '{"ticker": "AAPL", "action": "buy"}'
 ```
 
-Open and close a position. `CLOSE` with the direction of the open position closes all of it; there is no partial-close field.
+Open and close a position. `CLOSE` with the direction of the open position closes all of it. With Allow trims on, add `percent` or `quantity` to close part.
 
 ```json
 {"ticker": "AAPL", "action": "OPEN", "direction": "LONG"}

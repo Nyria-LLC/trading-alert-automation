@@ -59,7 +59,7 @@ The parts you write are the alert and its wording. The parts you configure once 
 ```
 
 - The token at the end of the URL is the only authentication. Treat the URL like a password and rotate the token if it leaks.
-- The alert does not set the size of an entry. Size comes from the bot's settings, so a `quantity` key on an entry alert is ignored.
+- The alert does not set the size of an entry. Size comes from the bot's settings, so a `quantity` key on an entry alert never sets a bot's size.
 - Duplicate bodies are dropped: the same body again within 30 seconds, or within 5 minutes with no other alert in between, answers `200` with `{"status": "duplicate"}`. To scale into a position, make each body different, for example with a unique `metadata.message_id`.
 - A `200` means the alert was read and handed to the bots. It does not mean the broker filled anything; the bot's log shows what the broker did.
 - Rate limit per webhook: 10 alerts at once, then 1 a second. Over that, the webhook answers `429` with a `Retry-After` header.

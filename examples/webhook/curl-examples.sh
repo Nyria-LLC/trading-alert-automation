@@ -34,7 +34,7 @@ case "$1" in
   plain-text)
     post_text 'AAPL long entry' ;;
 
-  # Explicit entries and exits. CLOSE closes the whole open position.
+  # Explicit entries and exits. CLOSE with no percent or quantity closes the whole open position.
   open-long)
     post_json '{"ticker": "AAPL", "action": "OPEN", "direction": "LONG", "order_type": "market"}' ;;
   close-long)
