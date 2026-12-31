@@ -149,7 +149,7 @@ See [examples/webhook](examples/webhook) and [Send alerts from your Python scrip
 | Alpaca | API key | yes | up to 4 legs | yes | Alpaca paper account |
 | Nyria Paper | nothing to connect | yes | up to 4 legs | yes | free simulated broker |
 
-The alert is the same for every broker. The bot you deploy decides where the order goes.
+The alert is the same for every broker. The bot you deploy decides where the order goes. Robinhood connects through an unofficial beta connection: [connect Robinhood to TradingView](https://nyria.io/automate/tradingview-to-robinhood).
 
 ### TradingView alerts to Charles Schwab
 
